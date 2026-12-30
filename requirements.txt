@@ -1,0 +1,7 @@
+# Library yang dibutuhkan proyek AI Vision + TTS
+# Install dengan: pip install -r requirements.txt
+
+opencv-python          # Akses kamera/webcam & pengolahan gambar
+google-generativeai    # SDK resmi Google Gemini (AI Vision)
+gTTS                   # Text-to-Speech Bahasa Indonesia (butuh internet)
+pygame                 # Memutar audio MP3 hasil TTS

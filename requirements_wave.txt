@@ -1,0 +1,7 @@
+# Library untuk proyek DETEKSI LAMBAIAN TANGAN (wave_detector.py)
+# Install dengan: pip install -r requirements_wave.txt
+
+opencv-python    # Akses webcam & menggambar
+mediapipe        # Pelacakan tangan (Hand Tracking)
+gTTS             # Text-to-Speech "Halo" Bahasa Indonesia (butuh internet)
+pygame          # Memutar audio MP3
